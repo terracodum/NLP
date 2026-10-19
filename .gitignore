@@ -1,0 +1,53 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+
+# --- Jupyter / Polyglot ---
+.ipynb_checkpoints/
+*.dotnet_interactive/
+.vscode/
+
+# --- Package managers ---
+# uv/poetry
+.uv/
+poetry.toml
+
+# --- Data & weights (никогда не в git) ---
+data/
+!data/.gitkeep
+checkpoints/
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+
+# --- Logs / experiment tracking ---
+logs/
+runs/
+wandb/
+mlruns/
+*.log
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Env secrets ---
+.env
