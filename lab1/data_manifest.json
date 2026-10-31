@@ -1,0 +1,28 @@
+{
+  "prepared_at": "2026-10-31",
+  "files": {
+    "cars.csv": {
+      "source": "ML_labs/cars.csv; исходный набор Used Cars Catalog (Р8)",
+      "target": "price_usd",
+      "sep": ",",
+      "sha256": "6fddc8bf1df2fcb3a3323a9d1004b57330b72b3fb8d24f35560239e261c61e1a",
+      "bytes": 7542506,
+      "rows": 38531
+    },
+    "students.csv": {
+      "source": "ML_labs/students.csv; набор статусов студентов из прежней ЛР1",
+      "target": "Target",
+      "sep": ";",
+      "sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae",
+      "bytes": 533230,
+      "rows": 4424
+    },
+    "ag_news_train.csv": {
+      "source": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv",
+      "usage": "Альтернативный текстовый корпус; стратифицированная подвыборка 4000 документов",
+      "sha256": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+      "bytes": 29470338,
+      "rows": 120000
+    }
+  }
+}
