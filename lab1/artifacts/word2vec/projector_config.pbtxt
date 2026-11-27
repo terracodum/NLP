@@ -1,0 +1,20 @@
+embeddings {
+  tensor_name: "CBOW · vectors"
+  metadata_path: "cbow_metadata.tsv"
+  tensor_path: "cbow_vectors.tsv"
+}
+embeddings {
+  tensor_name: "CBOW · pca"
+  metadata_path: "cbow_metadata.tsv"
+  tensor_path: "cbow_pca.tsv"
+}
+embeddings {
+  tensor_name: "Skip-gram · vectors"
+  metadata_path: "skipgram_metadata.tsv"
+  tensor_path: "skipgram_vectors.tsv"
+}
+embeddings {
+  tensor_name: "Skip-gram · pca"
+  metadata_path: "skipgram_metadata.tsv"
+  tensor_path: "skipgram_pca.tsv"
+}
